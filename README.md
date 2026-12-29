@@ -14,16 +14,16 @@ I'm a Computer Science undergraduate at **Khulna University of Engineering and T
 <img src="https://skillicons.dev/icons?i=cs,dotnet,go,cpp,c,rust,python,js,ts&perline=5" alt="Languages: C#, .NET, Go, C++, C, Rust, Python, JavaScript, TypeScript" />
 
 #### Frameworks & Web
-<img src="https://skillicons.dev/icons?i=blazor,nodejs,react,fastapi,django,flask,tailwind&perline=5" alt="Frameworks: Blazor, Node.js, React, FastAPI, Django, Flask, Tailwind CSS" />
+<img src="https://skillicons.dev/icons?i=nodejs,react,fastapi,django,flask,tailwind&perline=6" alt="Frameworks: Node.js, React, FastAPI, Django, Flask, Tailwind CSS" />
 
 </td>
 <td width="50%" valign="top">
 
 #### Data & Infrastructure
-<img src="https://skillicons.dev/icons?i=postgres,sqlite,redis,elasticsearch,docker,linux&perline=5" alt="Data and Infrastructure: PostgreSQL, SQLite, Redis, Elasticsearch, Docker, Linux" />
+<img src="https://skillicons.dev/icons?i=postgres,sqlite,redis,elasticsearch,docker,linux&perline=6" alt="Data and Infrastructure: PostgreSQL, SQLite, Redis, Elasticsearch, Docker, Linux" />
 
 #### Tooling & Delivery
-<img src="https://skillicons.dev/icons?i=git,githubactions,cmake&perline=5" alt="Tooling: Git, GitHub Actions, CMake" />
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,cmake,bash&perline=5" alt="Tooling: Git, GitHub, GitHub Actions, CMake, Bash" />
 
 </td>
 </tr>
